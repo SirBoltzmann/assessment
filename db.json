@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Dario Arica",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "María Flores",
+      "email": "manager@gmail.com",
+      "password": "123456789",
+      "role": "manager",
+      "status": "active"
+    }
+  ],
+  "records": [
+    {
+      "id": "10",
+      "name": "Valeria Mendoza",
+      "document": "74321658",
+      "email": "valeria.mendoza@gmail.com",
+      "phone": "921345678",
+      "status": "active",
+      "createdAt": "2026-07-08"
+    },
+    {
+      "name": "Hello World",
+      "document": "73766352",
+      "email": "hello.world@gmail.com",
+      "phone": "323232232",
+      "status": "pending",
+      "createdAt": "2026-07-18",
+      "id": "OffPBd7nVnk"
+    },
+    {
+      "name": "Dario Emanuel Arica Camacho",
+      "document": "73764352",
+      "email": "admin@gmail.com",
+      "phone": "992046840",
+      "status": "active",
+      "createdAt": "2026-07-18",
+      "id": "qIP0El6hs7k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
